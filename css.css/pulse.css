@@ -1,8 +1,17 @@
 :root {
+    /* farver */
     --lys-farve: #F5F5F4;
     --dark-farve: #393C44;
     --lys-grå-farve: #C9C9C9;
     --green-farve: #91997E;
+    /* font */
+    --overskrifter: "Didot", Georgia, serif;
+    --skrift-tekst: "Helvetica Neue", Arial, sans-serif;
+    /* font størrelser */
+    --h1-32: 40px;
+    --h2-24: 24px;
+    --h3-18: 18px;
+    --p-16: 16px;
 }
 
 /* HEADER SEKTION */
@@ -38,9 +47,22 @@
 
 /* searchbar */
 #soeg {
-    width: 70%;
+    width: 238px;
+    height: 26px;
     display: block;
     margin-left: auto;
+    border: none;
+    background-color: var(--lys-farve);
+    color: var(--dark-farve);
+    font-size: var(--h3-18);
+
+    background-image: url("../images/ikoner/search 1.svg");
+    /* sådan kun vises en gang */
+    background-repeat: no-repeat;
+    /* så den er i vendtre side */
+    background-position: 8px center;
+    /* Gør den ikke står oven i "søg" */
+    padding-left: 40px;
 }
 
 /* Samlet header */
@@ -50,3 +72,355 @@ header {
     padding: 24px;
 }
 
+/* HEROSEKTION */
+/* baggrunden på sektionen */
+.herosektion {
+    background-color: var(--dark-farve);
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+/* Slogan */
+.slogan {
+    text-align: center;
+    color: var(--lys-farve);
+    font-size: var(--h3-18);
+    font-family: var(--overskrifter);
+    /* fjernere det gap mellem header og slogan */
+    margin: 0;
+    padding: 24px;
+}
+
+/* Produktbilledet i hero-sektionen */
+.herosektion img {
+    /* Gør billedet til et blokelement */
+    display: block; 
+    /* Samme format som i figma */
+    width: 100%;
+    height: auto;
+    /* Centrerer billedet vandret */
+    margin: 0 auto; 
+}
+
+.produktbeskrivelse {
+    color: var(--lys-farve);
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+
+.produktbeskrivelse h1{
+    font-family: var(--overskrifter);
+    font-size: var(--h1-32);
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.beskrivelse {
+    font-family: var(--skrift-tekst);
+    font-size: var(--p-16);
+    font-style: italic;
+    padding: 0;
+}
+
+.produktbeskrivelse h3{
+    font-family: var(--overskrifter);
+    font-size: var(--h3-18);
+    padding: 0;
+    font-weight: 300;
+}
+
+/* Størrelsen på vurderingens stjerner */
+.herosektion img.vurdering {
+    width: 100px;
+    height: auto; /* Bevarer billedets proportioner */
+    margin: 0; /* Placerer stjernerne til venstre */
+}
+
+.produktbeskrivelse button {
+    font-family: var(--skrift-tekst);
+    font-size: var(--p-16);
+    font-weight: 450;
+    padding: 16px;
+    background-color: var(--lys-farve);
+    color: var(--dark-farve);
+    border: none;
+
+    /* centerer knappen */
+    display: flex;
+    align-items: center;
+    justify-self: center;
+}
+
+/* FUNKTIONER */
+.armbåndsfunktioner {
+    gap: 16px;
+    text-align: center;
+    padding: 24px;
+    background-color: var(--lys-farve);
+    color: var(--dark-farve);
+}
+
+.funktion-overskrift {
+    font-family: var(--overskrifter); /* Skrifttype fra root */
+    font-size: var(--h2-24); /* Størrelse fra root */
+
+    border-top: 1px solid var(--lys-grå-farve); /* Streg over */
+    border-bottom: 1px solid var(--lys-grå-farve); /* Streg under */
+
+    /* Luft over og under teksten, men ikke i siderne */
+    padding: 24px 0; 
+}
+
+/* SUNDHED */
+.sundhed {
+    font-family: var(--skrift-tekst);
+    font-size: var(--p-16);
+}
+
+.sundhed h3{
+    font-family: var(--overskrifter);
+    font-size: var(--h1-32);
+
+    /* Gør overskriften mindre fed */
+    font-weight: normal; 
+    /* Den mørke streg */
+    border-bottom: 2px solid var(--dark-farve); 
+    width: 300px;
+    /* Luft mellem teksten og stregen */
+    padding-bottom: 24px; 
+    padding-top: 8px;
+
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0;
+}
+
+/* Holder billedet inden for sundhedssektionen */
+.sundhed img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* Tekstboks med indvendig luft og diskret skygge */
+.sundhed-tekst {
+    padding: 16px;
+    margin-top: 16px;
+    text-align: left;
+    box-shadow: 0 0 4px var(--lys-grå-farve);
+    margin-top: 16px;
+    margin-bottom: 56px;
+}
+
+/* Når boksen er lukket, vises kun én linje med ... */
+.sundhed-tekst summary {
+    /* Gør teksten til et blokelement og fjerner standardpilen */
+    display: block;
+    /* Holder teksten på én linje */
+    white-space: nowrap;
+    overflow: hidden;
+    /* Viser ... */
+    text-overflow: ellipsis;
+    cursor: pointer;
+}
+
+/* Når boksen åbnes, må teksten fylde flere linjer */
+.sundhed-tekst[open] summary {
+    white-space: normal;
+}
+
+/* TRÆNING */
+.traening {
+    font-family: var(--skrift-tekst);
+    font-size: var(--p-16);
+    /* Streg over */
+    border-top: 1px solid var(--lys-grå-farve);
+    width: 100%;
+}
+
+.traening h3{
+    font-family: var(--overskrifter);
+    font-size: var(--h1-32);
+
+    /* Gør overskriften mindre fed */
+    font-weight: normal; 
+    /* Den mørke streg */
+    border-bottom: 2px solid var(--dark-farve); 
+    width: 300px;
+    /* Luft mellem den grå streg og teksten */
+    padding-top: 32px;
+    /* Fjerner browserens standardafstand over overskriften */
+    margin-top: 0;
+    /* Luft mellem teksten og den mørke streg */
+    padding-bottom: 24px; 
+    /* Luft mellem den mørke streg og billedet */
+    margin-bottom: 32px;
+    /* Centrerer overskriften og stregen */
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+/* Holder billedet inden for sundhedssektionen */
+.traening img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* Tekstboks med indvendig luft og diskret skygge */
+.traening-tekst {
+    padding: 16px;
+    margin-top: 16px;
+    margin-bottom: 32px; /* Luft før næste afsnit */
+    text-align: left;
+    box-shadow: 0 0 4px var(--lys-grå-farve);
+}
+
+/* Når boksen er lukket, vises kun én linje med ... */
+.traening-tekst summary {
+    /* Gør teksten til et blokelement og fjerner standardpilen */
+    display: block;
+    /* Holder teksten på én linje */
+    white-space: nowrap;
+    overflow: hidden;
+    /* Viser ... */
+    text-overflow: ellipsis;
+    cursor: pointer;
+}
+
+/* Når boksen åbnes, må teksten fylde flere linjer */
+.traening-tekst[open] summary {
+    white-space: normal;
+}
+
+/* SØVN */
+.sovn {
+    font-family: var(--skrift-tekst);
+    font-size: var(--p-16);
+    /* Streg over */
+    border-top: 1px solid var(--lys-grå-farve);
+    width: 100%;
+}
+
+.sovn h3{
+    font-family: var(--overskrifter);
+    font-size: var(--h1-32);
+
+    /* Gør overskriften mindre fed */
+    font-weight: normal; 
+    /* Den mørke streg */
+    border-bottom: 2px solid var(--dark-farve); 
+    width: 300px;
+    max-width: 100%; /* Stregen holder sig inden for skærmens bredde */
+    /* luft mellem tekst og grå steg */
+    padding-top: 32px;
+    margin-top: 0;
+    /* Luft mellem teksten og sort stregen */
+    padding-bottom: 24px; 
+    margin-bottom: 32px; /* Luft mellem stregen og billedet */
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+/* Holder billedet inden for sundhedssektionen */
+.sovn img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* Tekstboks med indvendig luft og diskret skygge */
+.sovn-tekst {
+    padding: 16px;
+    margin-top: 16px;
+    margin-bottom: 32px; /* Luft før næste afsnit */
+    text-align: left;
+    box-shadow: 0 0 4px var(--lys-grå-farve);
+}
+
+/* Når boksen er lukket, vises kun én linje med ... */
+.sovn-tekst summary {
+    /* Gør teksten til et blokelement og fjerner standardpilen */
+    display: block;
+    /* Holder teksten på én linje */
+    white-space: nowrap;
+    overflow: hidden;
+    /* Viser ... */
+    text-overflow: ellipsis;
+    cursor: pointer;
+}
+
+/* Når boksen åbnes, må teksten fylde flere linjer */
+.sovn-tekst[open] summary {
+    white-space: normal;
+}
+
+/* BATTERI */
+.batteri {
+    font-family: var(--skrift-tekst);
+    font-size: var(--p-16);
+    /* Streg over */
+    border-top: 1px solid var(--lys-grå-farve);
+    border-bottom: 1px solid var(--lys-grå-farve); /* Streg efter batteriafsnittet */
+    width: 100%;
+}
+
+.batteri h3{
+    font-family: var(--overskrifter);
+    font-size: var(--h1-32);
+
+    /* Gør overskriften mindre fed */
+    font-weight: normal; 
+    /* Den mørke streg */
+    border-bottom: 2px solid var(--dark-farve); 
+    width: 300px;
+    max-width: 100%; /* Stregen holder sig inden for skærmens bredde */
+    /* luft mellem tekst og grå steg */
+    padding-top: 32px;
+    margin-top: 0;
+    /* Luft mellem teksten og sort stregen */
+    padding-bottom: 24px; 
+    margin-bottom: 32px; /* Luft mellem stregen og billedet */
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+/* Holder billedet inden for sundhedssektionen */
+.batteri img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* Tekstboks med indvendig luft og diskret skygge */
+.batteri-tekst {
+    padding: 16px;
+    margin-top: 16px;
+    margin-bottom: 32px; /* Luft før stregen under afsnittet */
+    text-align: left;
+    box-shadow: 0 0 4px var(--lys-grå-farve);
+}
+
+/* Når boksen er lukket, vises kun én linje med ... */
+.batteri-tekst summary {
+    /* Gør teksten til et blokelement og fjerner standardpilen */
+    display: block;
+    /* Holder teksten på én linje */
+    white-space: nowrap;
+    overflow: hidden;
+    /* Viser ... */
+    text-overflow: ellipsis;
+    cursor: pointer;
+}
+
+/* Når boksen åbnes, må teksten fylde flere linjer */
+.batteri-tekst[open] summary {
+    white-space: normal;
+}

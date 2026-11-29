@@ -28,34 +28,109 @@
         </div>
 
         <!-- Input bruges til tekst, man kan skrive i. -->
-         <label for="soeg">Søg</label>
-         <input type="search" id="soeg">
-        <h1>PULSE. Athletics</h1>
-
-        <!-- Navigationen samler links til sidens afsnit. -->
-         <nav aria-label="Sidens indhold">
-            <a href="#sundhed">Sundhed</a>
-            <a href="#traening">Træning</a>
-            <a href="#soevn">Søvn</a>
-            <a href="#batteritid">Batteri tid</a>
-         </nav>
+         <!-- placeholder viser Søg inde i feltet, indtil man begynder at skrive. -->
+         <input type="search" id="soeg" placeholder="Søg" aria-label="Søg">
     </header>
 
     <Main>
-        <img src="images/sort.jpg" alt="Sort aktivitetsarmbånd vist fra flere vinkler og på en person">
-        <img src="images/solv.jpg" alt="Sølv aktivitetsarmbånd vist fra flere vinkler og på en person">
-        <img src="images/gron.jpg" alt="Grøn aktivitetsarmbånd vist fra flere vinkler og på en person">
 
-    <!-- Produktnavnet er en overskrift; produkttype og pris er tekst. -->
-    <h2>PULSE. Core ONYX</h2>
-    <p>PULSE. Athletics Armbånd</p>
-    <p>1.299 kr.</p>
+        <!-- HEROSEKTION -->
+        <section class="herosektion">
+            <!-- Sidens overskrift og slogan -->
+            <h1 class="slogan">PULSE. Athletics - Every Beat Counts</h1>
 
-    <!-- Vurderingen viser 4,5 ud af 5 stjerner. -->
-    <p>4,5 ud af 5 stjerner</p>
+            <img src="images/sort.jpg" alt="Sort aktivitetsarmbånd vist fra flere vinkler og på en person">
+            
+            <section class="produktbeskrivelse">
+                <h2>PULSE. Core ONYX</h2>
+                <p class="beskrivelse">PULSE. Athletics Armbånd</p>
+                <h3>1.299 kr.</h3>
+                <!-- Vurderingen viser 4,5 ud af 5 stjerner. -->
+                <img class="vurdering" src="images/vurdering.svg" alt="4,5 stjerner ud af 5">
+                <!-- Købsknappen -->
+                <button type="button">KØB NU</button>
+            </section>
+        </section>
 
-    <!-- Købsknappen -->
-    <button type="button">KØB NU</button>
+        <section class="armbåndsfunktioner">
+            <!-- overskrift for alle funktionerne -->
+             <h2 class="funktion-overskrift">ARMBÅNDETS FUNKTIONER</h2>
+            
+                <!-- SUNDHED -->
+                <section class="sundhed">
+                    <h3>Sundhed</h3>
+
+                    <!-- billede -->
+                    <img src="images/meditation.jpg" alt="Mand der mediterer med PULSE armbånd">
+
+                    <details class="sundhed-tekst">
+                        <summary>
+                            Lær din krop bedre at kende med data fra hele dagen.
+                            PULSE Core måler din puls løbende og registrerer din daglige
+                            aktivitet, så du kan se, hvordan dit aktivitetsniveau udvikler sig.
+                            Åbn PULSE-appen for at samle dine målinger ét sted, følge dine
+                            daglige mål og opdage mønstre i dine vaner.
+                        </summary>
+                    </details>
+                </section>
+
+                <!-- TRÆNING -->
+                <section class="traening">
+                    <h3>Træning</h3>
+
+                    <!-- billede -->
+                    <img src="images/træning.jpg" alt="Mand der løber med PULSE armbånd">
+
+                    <details class="traening-tekst">
+                        <summary>
+                            Få mere ud af din træning med et klart overblik over din indsats. 
+                            PULSE Core registrerer automatisk aktiviteter som styrketræning, løb, cykling og gang. 
+                            Følg din puls og træningsintensitet undervejs, 
+                            og se blandt andet træningstid, distance og kalorier i appen. 
+                            Sammenlign dine resultater over tid, og brug dem til at sætte nye mål og holde motivationen.
+                        </summary>
+                    </details>
+                </section>
+
+                <!-- SØVN -->
+                <section class="sovn">
+                    <h3>Søvn</h3>
+
+                    <!-- billede -->
+                    <img src="images/sovn.jpg" alt="Mand der sover med PULSE armbånd">
+
+                    <details class="sovn-tekst">
+                        <summary>
+                            Giv din krop tid til at komme sig, 
+                            så du kan planlægge din næste træning. 
+                            PULSE Core måler din søvnkvalitet og hvilepuls, 
+                            mens du sover. Se dine data i PULSE-appen, 
+                            følg din restitution over tid, og brug overblikket til at vurdere, 
+                            hvornår du er klar til en hård træning, 
+                            eller hvornår kroppen har brug for en roligere dag.
+                        </summary>
+                    </details>
+                </section>
+
+                <!-- BATTERI TID -->
+                <section class="batteri">
+                    <h3>Batteri Tid</h3>
+
+                    <!-- billede -->
+                    <img src="images/vandre.jpg" alt="Mand der vandre med PULSE armbånd">
+
+                    <details class="batteri-tekst">
+                        <summary>
+                            Følg din aktivitet både dag og nat med op til 10 dages batteritid på én opladning. 
+                            Det giver dig mulighed for at samle målinger fra træning, 
+                            hverdag og søvn uden at skulle oplade armbåndet hver dag. 
+                            Når batteriet skal oplades, tilslutter du nemt 
+                            PULSE Core til den magnetiske USB-C-dock.
+                        </summary>
+                    </details>
+                </section>
+
+        </section>
     </Main>
 
 </body>
