@@ -14,6 +14,11 @@
     --p-16: 16px;
 }
 
+body {
+    background-color: var(--lys-farve);
+    margin: 0;
+}
+
 /* HEADER SEKTION */
 /* Logo header */
 .logo1 {
@@ -71,11 +76,18 @@ header {
     color: var(--lys-farve);
     padding: 24px;
 }
+/* MAIN */
+main {
+    padding-left: 24px;
+    padding-right: 24px;
+}
 
 /* HEROSEKTION */
 /* baggrunden på sektionen */
 .herosektion {
     background-color: var(--dark-farve);
+    margin-left: -24px;
+    margin-right: -24px;
     padding-left: 24px;
     padding-right: 24px;
 }
@@ -88,7 +100,7 @@ header {
     font-family: var(--overskrifter);
     /* fjernere det gap mellem header og slogan */
     margin: 0;
-    padding: 24px;
+    padding: 24px 0; /* Luft over og under sloganet */
 }
 
 /* Produktbilledet i hero-sektionen */
@@ -155,7 +167,7 @@ header {
 .armbåndsfunktioner {
     gap: 16px;
     text-align: center;
-    padding: 24px;
+    padding: 24px 0; /* Luft over og under sektionen */
     background-color: var(--lys-farve);
     color: var(--dark-farve);
 }
@@ -423,4 +435,46 @@ header {
 /* Når boksen åbnes, må teksten fylde flere linjer */
 .batteri-tekst[open] summary {
     white-space: normal;
+}
+
+/* OM PULSE. */
+.omos {
+    margin-left: -24px;
+    margin-right: -24px;
+
+    background-color: var(--lys-grå-farve);
+    color: var(--dark-farve);
+    text-align: center;
+    padding: 32px 24px; /* Luft foroven/forneden og siderne */
+}
+
+.omos h1{
+    font-family: var(--overskrifter);
+    font-size: var(--h2-24);
+}
+
+.omos p{
+    font-family: var(--skrift-tekst);
+    font-size: var(--p-16);
+}
+
+.omos img{
+    /* laver block for at fjerne ekstra plads under billedet */
+    display: block;
+    width: 100%;
+}
+
+.omos button {
+    font-family: var(--skrift-tekst);
+    font-size: var(--p-16);
+    font-weight: 450;
+    padding: 16px;
+    background-color: var(--dark-farve);
+    color: var(--lys-farve);
+    border: none;
+
+    /* centerer knappen */
+    display: flex;
+    align-items: center;
+    justify-self: center;
 }
