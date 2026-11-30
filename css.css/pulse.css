@@ -637,6 +637,7 @@ main {
     font-family: var(--overskrifter);
     font-size: var(--h1-32);
     color: var(--dark-farve);
+    margin-top: 56px;
 }
 
 .app img {
@@ -653,7 +654,7 @@ main {
     border: none;
     cursor: pointer;
     margin-top: 24px;
-    margin-bottom: 24px;
+    margin-bottom: 56px;
 
     /* centerer knappen */
     display: flex;
@@ -670,6 +671,7 @@ main {
     padding: 24px;
 }
 
+/* menuer */
 .footer details {
     background-color: var(--lys-farve);
     color: var(--dark-farve);
@@ -696,4 +698,66 @@ main {
     padding: 16px;
     /* stregen over punkterne */
     border-top: 1px solid var(--lys-grå-farve);
+}
+
+/* SoMe */
+
+.some {
+    margin-top: 40px;
+}
+
+.some p {
+    font-size: var(--p-16);
+    font-family: var(--skrift-tekst);
+    color: var(--lys-farve);
+}
+
+.some-ikoner {
+    display: flex;
+    /* lodret i midten */
+    align-items: center;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.some-ikoner img {
+    width: 80px;
+    height: auto;
+    cursor: pointer;
+}
+
+/* Betalingsmetoder */
+.betalingsmetoder {
+    margin-top: 40px;
+}
+
+.betalingsmetoder p {
+    font-size: var(--p-16);
+    font-family: var(--skrift-tekst);
+    color: var(--lys-farve);
+}
+
+.kort1 {
+    display: flex;
+    /* lodret i midten */
+    align-items: center;
+    gap: 32px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.kort2 {
+    display: flex;
+    /* lodret i midten */
+    align-items: center;
+    gap: 32px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.kort1 img,
+.kort2 img {
+ cursor: pointer;
+ width: 72px;
+ height: auto;
 }
