@@ -4,6 +4,7 @@
     --dark-farve: #393C44;
     --lys-grå-farve: #C9C9C9;
     --green-farve: #91997E;
+    --dark-green: #555C43;
     /* font */
     --overskrifter: "Didot", Georgia, serif;
     --skrift-tekst: "Helvetica Neue", Arial, sans-serif;
@@ -35,10 +36,12 @@ body {
 .ikoner-header img {
     width: 24px;
     height: auto;
+    cursor: pointer;
 }
 .ikoner-header button {
     background: transparent;
     border: none;
+    cursor: pointer;
 }
 
 /* Top header (uden søgeikon) */
@@ -60,6 +63,7 @@ body {
     background-color: var(--lys-farve);
     color: var(--dark-farve);
     font-size: var(--h3-18);
+    cursor: pointer;
 
     background-image: url("../images/ikoner/search 1.svg");
     /* sådan kun vises en gang */
@@ -156,6 +160,7 @@ main {
     background-color: var(--lys-farve);
     color: var(--dark-farve);
     border: none;
+    cursor: pointer;
 
     /* centerer knappen */
     display: flex;
@@ -472,6 +477,7 @@ main {
     background-color: var(--dark-farve);
     color: var(--lys-farve);
     border: none;
+    cursor: pointer;
 
     /* centerer knappen */
     display: flex;
@@ -520,3 +526,174 @@ main {
     cursor: pointer;
 }
 
+/* GRØN WILD ARMBÅND */
+.wild {
+    background-color: var(--dark-green);
+    color: var(--lys-farve);
+
+    margin-left: -24px;
+    margin-right: -24px;
+    padding: 24px;
+}
+
+.wild img {
+    width: 100%;
+}
+
+.wild h2 {
+    font-family: var(--overskrifter);
+    font-size: var(--h2-24);
+    text-align: center;
+}
+
+.wild h3 {
+    font-family: var(--overskrifter);
+    font-size: var(--h3-18);
+    font-weight: 300;
+}
+
+.wild p{
+    font-family: var(--skrift-tekst);
+    font-size: var(--p-16);
+    font-style: italic;
+    font-weight: 300;
+}
+
+.wild button{
+    font-family: var(--skrift-tekst);
+    font-size: var(--p-16);
+    font-weight: 450;
+    padding: 16px;
+    background-color: var(--lys-farve);
+    color: var(--dark-farve);
+    border: none;
+    cursor: pointer;
+    margin-top: 24px;
+    margin-bottom: 24px;
+
+    /* centerer knappen */
+    display: flex;
+    align-items: center;
+    justify-self: center;
+}
+
+/* GRÅT CHROME ARMBÅND */
+.chrome {
+    background-color: var(--lys-grå-farve);
+    color: #393C44;
+
+    margin-left: -24px;
+    margin-right: -24px;
+    padding: 24px;
+}
+
+.chrome img{
+    width: 100%;
+}
+
+.chrome h2 {
+    font-family: var(--overskrifter);
+    font-size: var(--h2-24);
+    text-align: center;
+}
+
+.chrome h3 {
+    font-family: var(--overskrifter);
+    font-size: var(--h3-18);
+    font-weight: 300;
+}
+
+.chrome p{
+    font-family: var(--skrift-tekst);
+    font-size: var(--p-16);
+    font-style: italic;
+    font-weight: 300;
+}
+.chrome button {
+    font-family: var(--skrift-tekst);
+    font-size: var(--p-16);
+    font-weight: 450;
+    padding: 16px;
+    background-color: var(--dark-farve);
+    color: var(--lys-farve);
+    border: none;
+    cursor: pointer;
+    margin-top: 24px;
+    margin-bottom: 24px;
+
+    /* centerer knappen */
+    display: flex;
+    align-items: center;
+    justify-self: center;
+}
+
+/* APP */
+
+.app {
+    text-align: center;
+}
+
+.app h1{
+    font-family: var(--overskrifter);
+    font-size: var(--h1-32);
+    color: var(--dark-farve);
+}
+
+.app img {
+    width: 100%;
+}
+
+.app button{
+    font-family: var(--skrift-tekst);
+    font-size: var(--p-16);
+    font-weight: 450;
+    padding: 16px;
+    background-color: var(--dark-farve);
+    color: var(--lys-farve);
+    border: none;
+    cursor: pointer;
+    margin-top: 24px;
+    margin-bottom: 24px;
+
+    /* centerer knappen */
+    display: flex;
+    align-items: center;
+    justify-self: center;
+}
+
+/* FOOTER */
+
+.footer {
+    background-color: var(--dark-farve);
+    color: var(--lys-farve);
+    font-family: var(--skrift-tekst);
+    padding: 24px;
+}
+
+.footer details {
+    background-color: var(--lys-farve);
+    color: var(--dark-farve);
+    /* skabe luft mellem menuerne */
+    margin-bottom: 24px;
+}
+
+.footer summary {
+    padding: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Listen med punkter i den åbne menu */
+.footer ul {
+    /* Fjerner listeprikkerne */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* punkterne hver for sig */
+.footer li {
+    padding: 16px;
+    /* stregen over punkterne */
+    border-top: 1px solid var(--lys-grå-farve);
+}
