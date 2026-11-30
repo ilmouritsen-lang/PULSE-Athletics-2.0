@@ -478,3 +478,45 @@ main {
     align-items: center;
     justify-self: center;
 }
+
+/* ANMELDELSER */
+.anmeldelser {
+    padding: 48px 0;
+    text-align: center;
+}
+
+/* tekst */
+.anmeldelser h1 {
+    font-family: var(--overskrifter);
+    font-size: var(--h1-32);
+    margin-bottom: 32px;
+}
+
+.anmeldelsesraekke {
+    display: flex; 
+    gap: 24px; 
+    /* Gør det muligt at rulle sidelæns */
+    overflow-x: auto; 
+}
+
+/* billeder af anmeldelser */
+.anmeldelsesraekke img {
+    width: 220px; 
+    height: auto; 
+    flex-shrink: 0; /* Forhindrer billederne i at blive klemt sammen */
+}
+
+/* pilene */
+.pilene {
+    display: flex;
+    justify-content: center; 
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.pilene button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
