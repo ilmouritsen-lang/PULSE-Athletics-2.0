@@ -20,7 +20,7 @@ body {
     margin: 0;
 }
 
-/* HEADER SEKTION */
+    /* HEADER SEKTION */
 /* Logo header */
 .logo1 {
     width: 64px;
@@ -86,7 +86,7 @@ main {
     padding-right: 24px;
 }
 
-/* HEROSEKTION */
+    /* HEROSEKTION */
 /* baggrunden på sektionen */
 .herosektion {
     background-color: var(--dark-farve);
@@ -168,7 +168,7 @@ main {
     justify-self: center;
 }
 
-/* FUNKTIONER */
+    /* FUNKTIONER */
 .armbåndsfunktioner {
     gap: 16px;
     text-align: center;
@@ -188,7 +188,7 @@ main {
     padding: 24px 0; 
 }
 
-/* SUNDHED */
+    /* SUNDHED */
 .sundhed {
     font-family: var(--skrift-tekst);
     font-size: var(--p-16);
@@ -247,7 +247,7 @@ main {
     white-space: normal;
 }
 
-/* TRÆNING */
+    /* TRÆNING */
 .traening {
     font-family: var(--skrift-tekst);
     font-size: var(--p-16);
@@ -313,7 +313,7 @@ main {
     white-space: normal;
 }
 
-/* SØVN */
+    /* SØVN */
 .sovn {
     font-family: var(--skrift-tekst);
     font-size: var(--p-16);
@@ -377,7 +377,7 @@ main {
     white-space: normal;
 }
 
-/* BATTERI */
+    /* BATTERI */
 .batteri {
     font-family: var(--skrift-tekst);
     font-size: var(--p-16);
@@ -442,7 +442,7 @@ main {
     white-space: normal;
 }
 
-/* OM PULSE. */
+    /* OM PULSE. */
 .omos {
     margin-left: -24px;
     margin-right: -24px;
@@ -526,7 +526,7 @@ main {
     cursor: pointer;
 }
 
-/* GRØN WILD ARMBÅND */
+    /* GRØN WILD ARMBÅND */
 .wild {
     background-color: var(--dark-green);
     color: var(--lys-farve);
@@ -577,7 +577,7 @@ main {
     justify-self: center;
 }
 
-/* GRÅT CHROME ARMBÅND */
+    /* GRÅT CHROME ARMBÅND */
 .chrome {
     background-color: var(--lys-grå-farve);
     color: #393C44;
@@ -627,8 +627,7 @@ main {
     justify-self: center;
 }
 
-/* APP */
-
+    /* APP */
 .app {
     text-align: center;
 }
@@ -662,8 +661,7 @@ main {
     justify-self: center;
 }
 
-/* FOOTER */
-
+    /* FOOTER */
 .footer {
     background-color: var(--dark-farve);
     color: var(--lys-farve);
@@ -760,4 +758,541 @@ main {
  cursor: pointer;
  width: 72px;
  height: auto;
+}
+
+.soeg-mobil {
+    display: block;
+
+    /* Feltet fylder 60 % og ligger til højre */
+    width: 60%;
+    box-sizing: border-box;
+    /* auto den ledige plads til venstre for feltet. Det skubber feltet helt over til højre. (over, højre, under, venstre) */
+    margin: 24px 0 0 auto;
+
+    height: 40px;
+    border: none;
+    background-color: var(--lys-farve);
+    color: var(--dark-farve);
+    font-size: var(--p-16);
+    font-family: var(--skrift-tekst);
+
+    /* Det mørke søgeikon fra din billedmappe */
+    background-image: url("../images/ikoner/search 1.svg");
+    background-repeat: no-repeat;
+    background-position: 8px center;
+    background-size: 20px;
+    padding-left: 40px;
+}
+
+/* Søgefelt og informationslinje er skjult på mobil */
+#soeg,
+.informationslinje {
+    display: none;
+}
+
+/* Den fælles overskrift vises kun på desktop */
+.variant-slogan {
+    display: none;
+}
+
+/* Tablet og computer */
+@media (min-width: 900px) {
+
+        /* HEADER */
+    #soeg {
+        display: block;
+
+        /* Skubber søgefeltet over mod ikonerne */
+        margin-left: auto;
+        margin-right: 16px;
+
+        width: 400px;
+        box-sizing: border-box;
+
+        /* Søgefeltets udseende */
+        background-color: transparent;
+        border: 1px solid var(--lys-farve);
+        color: var(--lys-farve);
+        font-family: var(--skrift-tekst);
+        font-size: var(--h3-18);
+
+        /* Lyst søgeikon i venstre side */
+        background-image: url("../images/ikoner/search-light.svg");
+        background-repeat: no-repeat;
+        background-position: 8px center;
+        background-size: 20px;
+        padding-left: 36px; /* Giver plads mellem ikonet og teksten */
+    }
+
+    /* Skjul mobilens søgefelt på større skærme */
+    .soeg-mobil {
+        display: none;
+    }
+
+    /* Den grå linje under headeren */
+    .informationslinje {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+
+        background-color: var(--lys-grå-farve);
+        color: var(--dark-farve);
+        font-family: var(--skrift-tekst);
+
+        margin-left: -24px;
+        margin-right: -24px;
+        padding: 8px;
+    }
+
+        /* HERO */
+    .herosektion {
+        display: grid;
+
+        /* To kolonner: billedet til venstre, teksten til højre */
+        grid-template-columns: 1.3fr 1fr;
+
+        /* Afstand mellem gridets elementer */
+        gap: 24px 48px;
+
+        /* Placerer teksten midt ud for billedet */
+        align-items: center;
+
+        /* Luft i siderne og under indholdet */
+        padding: 0 48px 24px;
+    }
+
+    .slogan {
+        /* Sloganet fylder begge kolonner */
+        grid-column: 1 / -1;
+
+        text-align: left;
+        font-size: var(--h2-24);
+        font-family: var(--overskrifter);
+        font-weight: 200;
+        /* luft over, siderne, under */
+        padding: 32px 0 24px;
+    }
+
+    /* Picture-elementet fylder billedets kolonne */
+    .hero-billede {
+        display: block;
+        width: 100%;
+    }
+
+    /* Billedet fylder kolonnen uden at blive strakt */
+    .hero-billede img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Fjerner mobilens ekstra luft over og under teksten */
+    .produktbeskrivelse {
+        padding: 0;
+    }
+
+    /* Produktnavn */
+    .produktbeskrivelse h2 {
+        font-family: var(--overskrifter);
+        font-size: 32px;
+        font-weight: normal;
+        /* margin over, siderne, under */
+        margin: 0 0 12px;
+    }
+
+    /* Produktbeskrivelsen under navnet */
+    .produktbeskrivelse .beskrivelse {
+        font-family: var(--overskrifter);
+        font-size: 24px;
+        font-style: italic;
+    }
+
+    /* Stjernernes størrelse */
+    .herosektion img.vurdering {
+        width: 176px;
+    }
+
+    /* Knappen placeres til venstre under teksten */
+    .produktbeskrivelse button {
+        width: 176px;
+        justify-content: center;
+        justify-self: start;
+        margin-top: 40px;
+    }
+
+        /* FUNKTIONSSEKTIONER PÅ COMPUTER */
+
+    /* Samme layout for alle fire funktioner */
+    .sundhed,
+    .traening,
+    .sovn,
+    .batteri {
+        display: grid;
+
+        /* Tekst til venstre og billede til højre */
+        grid-template-columns: 1fr 1fr;
+
+        /* Luft mellem kolonnerne og omkring indholdet */
+        column-gap: 80px;
+        /* over/under og siderne */
+        padding: 48px 10%;
+        /* padding er en del af tekten så de ikke bliver større end de 100% */
+        box-sizing: border-box;
+
+        text-align: left;
+    }
+
+    /* Overskriften placeres øverst til venstre */
+    .sundhed h3,
+    .traening h3,
+    .sovn h3,
+    .batteri h3 {
+        grid-column: 1;
+        grid-row: 1;
+
+        width: auto;
+        /* over, siderne, under */
+        margin: 0 0 24px;
+        /* nulstille mobilversion */
+        padding: 0;
+        border: none; /* Fjerner mobilens streg under overskriften */
+    }
+
+    /* Tekstboksen placeres under overskriften */
+    .sundhed-tekst,
+    .traening-tekst,
+    .sovn-tekst,
+    .batteri-tekst {
+        grid-column: 1;
+        grid-row: 2;
+
+        /* så billedet ikke bliver presset ud af skærmen */
+        min-width: 0;
+        margin: 0;
+        align-self: start;
+    }
+
+    /* Billedet fylder højre side ud for begge tekstrækker */
+    .sundhed img,
+    .traening img,
+    .sovn img,
+    .batteri img {
+        grid-column: 2;
+        grid-row: 1 / 3;
+
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        margin: 0;
+        justify-self: end;
+        align-self: center;
+    }
+
+        /* OM PULSE PÅ COMPUTER */
+    .omos {
+        display: grid;
+
+        /* To lige brede kolonner */
+        grid-template-columns: 1fr 1fr;
+
+        /* Luft mellem billedet og teksten */
+        column-gap: 64px;
+
+        /* Luft inde i den grå sektion */
+        padding: 48px;
+    }
+
+    /* Billedet ligger til venstre over alle tre rækker */
+    .omos img {
+        grid-column: 1;
+        grid-row: 1 / 4;
+
+        width: 100%;
+        height: auto;
+        align-self: center;
+    }
+
+    /* Overskriften ligger øverst til højre */
+    .omos h2 {
+        grid-column: 2;
+        grid-row: 1;
+
+        font-family: var(--overskrifter);
+        font-size: 32px;
+        /* over, sider, under */
+        margin: 0 0 24px;
+        /* Flytter overskriften til bunden af sin række */
+        align-self: end;
+    }
+
+    /* Beskrivelsen ligger under overskriften */
+    .omos p {
+        grid-column: 2;
+        grid-row: 2;
+
+        /* over, sider, under */
+        margin: 0 0 24px;
+        /* flytter teksten til toppen af sin rækken */
+        align-self: start;
+    }
+
+    /* Knappen ligger nederst i højre kolonne */
+    .omos button {
+        grid-column: 2;
+        grid-row: 3;
+
+        width: 176px;
+        /* Centrerer indholdet inde i knappen */
+        justify-content: center;
+        /* Centrerer selve knappen vandret */
+        justify-self: center;
+        /* Placerer selve knappen øverst */
+        align-self: start;
+    }
+
+        /* ANMELDELSER PÅ COMPUTER */
+    .anmeldelser {
+        /* Luft over og under hele sektionen */
+        padding: 80px 0;
+
+        /* Grå streger over og under sektionen */
+        border-top: 1px solid var(--lys-grå-farve);
+        border-bottom: 1px solid var(--lys-grå-farve);
+    }
+
+    .anmeldelser h1 {
+        /* Luft mellem overskriften og anmeldelserne */
+        margin: 0 0 48px;
+        font-weight: normal;
+    }
+
+    .anmeldelsesraekke {
+        /* Centrerer de tre anmeldelser på siden */
+        justify-content: center;
+        /* Afstand mellem anmeldelserne */
+        gap: 48px;
+        /* Rækken skal ikke rulle sidelæns på desktop */
+        overflow-x: visible;
+    }
+
+    /* Pilene er kun nødvendige på mobil */
+    .pilene {
+        display: none;
+    }
+
+        /* WILD og CHROME */
+    .produktvarianter {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 48px;
+        /* ekstra padding top og bund */
+        padding: 56px 0;
+
+        /* Grå streg under begge produkter */
+        border-bottom: 1px solid var(--lys-grå-farve);
+    }
+
+    /* slogen over wild og chrome */
+    .variant-slogan {
+    display: block;
+
+    /* Overskriften går hen over begge kolonner */
+    grid-column: 1 / -1;
+
+    text-align: center;
+    font-family: var(--overskrifter);
+    font-size: var(--h2-24);
+    color: var(--dark-farve);
+    margin: 0;
+    }
+
+    /* To kolonner inde i hver produktsektion */
+    .wild,
+    .chrome {
+        display: grid;
+        /* To kolonner: billedet til venstre, teksten til højre */
+        grid-template-columns: 1.3fr 1fr;
+        column-gap: 24px;
+
+        /* Nulstiller mobilenversion */
+        margin: 0;
+        /* luft i boks */
+        padding: 16px;
+        /* padding tæller med i bredden */
+        box-sizing: border-box;
+    }
+
+    /* Skjuler de store mobiloverskrifter på desktop */
+    .wild h2,
+    .chrome h2 {
+        display: none;
+    }
+
+    /* Billedet ligger i venstre kolonne */
+    .wild img,
+    .chrome img {
+        /* billeder ligger til venstre */
+        grid-column: 1;
+        /* fylder alle tre rækkelinjer */
+        grid-row: 1 / 4;
+
+        width: 100%;
+        height: auto;
+        align-self: center;
+    }
+
+    /* Produktnavnet ligger øverst til højre */
+    .wild h3,
+    .chrome h3 {
+        grid-column: 2;
+        grid-row: 1;
+
+        /* luft under overskriften */
+        margin: 0 0 8px;
+        align-self: end;
+    }
+
+    /* Beskrivelsen ligger under navnet */
+    .wild p,
+    .chrome p {
+        grid-column: 2;
+        grid-row: 2;
+
+        /* luft under teksten */
+        margin: 0 0 16px;
+    }
+
+    /* Knappen ligger under teksten */
+    .wild button,
+    .chrome button {
+        grid-column: 2;
+        grid-row: 3;
+
+        margin: 0;
+        /* ligger i toppen af rækken */
+        justify-self: start;
+        align-self: start;
+    }
+
+        /* APP-SEKTION PÅ COMPUTER */
+    .app {
+        display: grid;
+
+        /* Billede til venstre og tekst til højre */
+        grid-template-columns: 1fr 1fr;
+        column-gap: 48px;
+
+        /* Luft over og under sektionen */
+        padding: 48px 0;
+
+        /* Grå streg under sektionen */
+        border-bottom: 1px solid var(--lys-grå-farve);
+    }
+
+    /* Appbilledet fylder begge rækker til venstre */
+    .app img {
+        grid-column: 1;
+        grid-row: 1 / 3;
+
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+
+        /* Placerer billedet mod midten af sektionen */
+        /* vandret - helt til højre */
+        justify-self: end;
+        /* lodret */
+        align-self: center;
+    }
+
+    /* Overskriften ligger øverst til højre */
+    .app h1 {
+        grid-column: 2;
+        grid-row: 1;
+
+        /* Nulstiller mobilens margin */
+        margin: 0 0 24px;
+
+        /* Flytter overskriften ned mod knappen */
+        align-self: end;
+    }
+
+    /* Knappen ligger under overskriften */
+    .app button {
+        grid-column: 2;
+        grid-row: 2;
+
+        /* Nulstiller mobilens margener */
+        margin: 0;
+
+        justify-content: center;
+        justify-self: center;
+        /* øverst på rækkelinjen */
+        align-self: start;
+    }
+
+        /* FOOTER PÅ COMPUTER */
+    .footer {
+        display: grid;
+
+        /* Tre kolonner: menuer, sociale medier og betaling */
+        grid-template-columns: 1.3fr 1fr 1fr;
+
+        /* Afstand mellem rækker, kolonner */
+        gap: 16px 48px;
+
+        /* Luft rundt om indholdet */
+        padding: 64px 6%;
+
+        /* Elementerne starter øverst i deres felter */
+        align-items: start;
+    }
+
+    /* De to menuer står under hinanden til venstre */
+    .footer details {
+        grid-column: 1;
+
+        /* Fjerner mobilens ekstra afstand under menuerne */
+        margin: 0;
+    }
+
+    /* Sociale medier i midterste kolonne (både tekst og billeder) */
+    .some {
+        grid-column: 2;
+        grid-row: 1 / 3;
+
+        margin: 0;
+        text-align: center;
+    }
+
+    /* Centrerer de sociale ikoner */
+    .some-ikoner {
+        justify-content: center;
+        gap: 24px;
+    }
+
+    .some-ikoner img {
+        width: 40px;
+    }
+
+    /* Betalingsmetoder i højre kolonne (både tekst og billeder) */
+    .betalingsmetoder {
+        grid-column: 3;
+        grid-row: 1 / 3;
+
+        margin: 0;
+        text-align: center;
+    }
+
+    /* Centrerer de to rækker af betalingsikoner */
+    .kort1,
+    .kort2 {
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .kort1 img,
+    .kort2 img {
+        width: 52px;
+    }
+
 }

@@ -12,6 +12,10 @@
         <div class="top-header">
             <img class="logo1" src="images/logo1.svg" alt="PULSE. Athletics">
 
+            <!-- Søgefeltet vises på større skærme -->
+            <input type="search" id="soeg" placeholder="Søg" aria-label="Søg">
+
+
             <div class="ikoner-header">
                 <button type="button" aria-label="Bruger">
                     <img src="images/ikoner/user-round 1.svg" alt="">
@@ -27,19 +31,31 @@
             </div>
         </div>
 
-        <!-- Input bruges til tekst, man kan skrive i. -->
-         <!-- placeholder viser Søg inde i feltet, indtil man begynder at skrive. -->
-         <input type="search" id="soeg" placeholder="Søg" aria-label="Søg">
+        <!-- Søgefelt under headeren på mobil -->
+        <input type="search" class="soeg-mobil" placeholder="Søg" aria-label="Søg">
+
     </header>
 
-    <Main>
+    <!-- Informationslinjen vises på større skærme -->
+        <div class="informationslinje">
+            <span>Hjælp og kontakt</span>
+            <span>30 dages returret</span>
+            <span>Gratis standardlevering</span>
+        </div>
 
+    <Main>
         <!-- HEROSEKTION -->
         <section class="herosektion">
             <!-- Sidens overskrift og slogan -->
             <h1 class="slogan">PULSE. Athletics - Every Beat Counts</h1>
 
-            <img src="images/sort.jpg" alt="Sort aktivitetsarmbånd vist fra flere vinkler og på en person">
+            <picture class="hero-billede">
+                <!-- Det brede billede vises fra 768 px -->
+                <source media="(min-width: 900px)" srcset="images/hero-skarp.png">
+
+                <!-- Det kvadratiske billede vises på mindre skærme -->
+                <img src="images/sort.jpg" alt="Sort aktivitetsarmbånd vist fra flere vinkler og på en person">
+            </picture>
             
             <section class="produktbeskrivelse">
                 <h2>PULSE. Core ONYX</h2>
@@ -158,31 +174,38 @@
             </div>
         </section>
 
-        <!--GRØN WILD ARMBÅND -->
-        <section class="wild">
-            <h2>SKABT TIL TRÆNING</h2>
-            <img src="images/wild.jpg" alt="grønt armbånd">
-            <button type="button">KØB NU</button>
-            <h3>PULSE. Core WILD</h3>
-            <p>PULSE. Athletics Armbånd</p>
-        </section>
 
-         <!--GRÅT CHROME ARMBÅND -->
-        <section class="chrome">
-            <h2>DESIGNET TIL EN HVER ANLEDNING</h2>
-            <img src="images/chrome.jpg" alt="gråt armbånd">
-            <button type="button">KØB NU</button>
-            <h3>PULSE. Core CHROME</h3>
-            <p>PULSE. Athletics Armbånd</p>
-        </section>
+    <!-- Her kommer dine eksisterende WILD- og CHROME-sektioner -->
+        <div class="produktvarianter">
+            <h2 class="variant-slogan">SKABT TIL TRÆNING – DESIGNET TIL ENHVER ANLEDNING</h2>
 
-        <!-- APP -->
-         <section class="app">
-            <h1>DIN DATA, DIN UDVIKLING</h1>
-            <img src="images/App.jpg" alt="pulse. appen">
-            <button type="button">DOWNLOAD APP</button>
-         </section>
+            <!--GRØN WILD ARMBÅND -->
+            <section class="wild">
+                <h2>SKABT TIL TRÆNING</h2>
+                <img src="images/wild.jpg" alt="grønt armbånd">
+                <button type="button">KØB NU</button>
+                <h3>PULSE. Core WILD</h3>
+                <p>PULSE. Athletics Armbånd</p>
+            </section>
+
+            <!--GRÅT CHROME ARMBÅND -->
+            <section class="chrome">
+                <h2>DESIGNET TIL EN HVER ANLEDNING</h2>
+                <img src="images/chrome.jpg" alt="gråt armbånd">
+                <button type="button">KØB NU</button>
+                <h3>PULSE. Core CHROME</h3>
+                <p>PULSE. Athletics Armbånd</p>
+            </section>
+            </div>
+
+            <!-- APP -->
+            <section class="app">
+                <h1>DIN DATA, DIN UDVIKLING</h1>
+                <img src="images/App.jpg" alt="pulse. appen">
+                <button type="button">DOWNLOAD APP</button>
+            </section>
     </Main>
+
 
     <!-- Sidens footer -->
     <footer class="footer">
