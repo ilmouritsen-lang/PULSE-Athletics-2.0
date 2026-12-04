@@ -795,6 +795,18 @@ main {
     display: none;
 }
 
+/* Centrer knapperne på mobil */
+@media (max-width: 899px) {
+    .produktbeskrivelse button,
+    .omos button,
+    .wild button,
+    .chrome button,
+    .app button {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
 /* Tablet og computer */
 @media (min-width: 900px) {
 
