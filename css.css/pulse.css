@@ -838,9 +838,6 @@ main {
         background-color: var(--lys-grå-farve);
         color: var(--dark-farve);
         font-family: var(--skrift-tekst);
-
-        margin-left: -24px;
-        margin-right: -24px;
         padding: 8px;
     }
 
