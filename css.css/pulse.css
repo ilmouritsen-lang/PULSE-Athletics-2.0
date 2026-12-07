@@ -858,7 +858,6 @@ main {
         font-family: var(--skrift-tekst);
         padding: 8px;
     }
-}
 
         /* HERO */
     .herosektion {
@@ -1338,3 +1337,5 @@ padding: 0 0 24px;
     .kort2 img {
         width: 52px;
     }
+
+}
