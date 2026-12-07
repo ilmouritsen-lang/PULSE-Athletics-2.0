@@ -177,15 +177,21 @@ main {
     color: var(--dark-farve);
 }
 
+/* Stregen med pil som er et billede */
+.funktion-streg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 .funktion-overskrift {
     font-family: var(--overskrifter); /* Skrifttype fra root */
     font-size: var(--h2-24); /* Størrelse fra root */
 
-    border-top: 1px solid var(--lys-grå-farve); /* Streg over */
     border-bottom: 1px solid var(--lys-grå-farve); /* Streg under */
 
     /* Luft over og under teksten, men ikke i siderne */
-    padding: 24px 0; 
+    padding: 0 24px 0; 
 }
 
     /* SUNDHED */
@@ -852,22 +858,21 @@ main {
         font-family: var(--skrift-tekst);
         padding: 8px;
     }
+}
 
         /* HERO */
     .herosektion {
         display: grid;
-
-        /* To kolonner: billedet til venstre, teksten til højre */
-        grid-template-columns: 1.3fr 1fr;
-
+        /* To kolonner: billedet til venstre, teksten til højre (minimum til venstre og maximum til højre*/
+        grid-template-columns: minmax(0, 570px) minmax(200px, 330px);
+        justify-content: center;
         /* Afstand mellem gridets elementer */
-        gap: 24px 48px;
-
+        column-gap: 64px;
+        row-gap: 0;
         /* Placerer teksten midt ud for billedet */
         align-items: center;
-
         /* Luft i siderne og under indholdet */
-        padding: 0 48px 24px;
+        padding: 0 32px 30px;
     }
 
     .slogan {
@@ -879,13 +884,14 @@ main {
         font-family: var(--overskrifter);
         font-weight: 200;
         /* luft over, siderne, under */
-        padding: 32px 0 24px;
+        padding: 32px 0 48px;
     }
 
     /* Picture-elementet fylder billedets kolonne */
     .hero-billede {
         display: block;
-        width: 100%;
+        width: 570px;
+        max-width: 100%;
     }
 
     /* Billedet fylder kolonnen uden at blive strakt */
@@ -894,9 +900,11 @@ main {
         height: auto;
     }
 
-    /* Fjerner mobilens ekstra luft over og under teksten */
     .produktbeskrivelse {
+         /* Fjerner mobilens ekstra luft over og under teksten */
         padding: 0;
+        /* placerer teksten i midten for billedet */
+        align-self: center;
     }
 
     /* Produktnavn */
@@ -928,8 +936,35 @@ main {
         margin-top: 40px;
     }
 
+    .herosektion img.vurdering {
+        width: 160px;
+    }
+
+    .produktbeskrivelse button {
+        width: 160px;
+        justify-content: center;
+    }
+
         /* FUNKTIONSSEKTIONER PÅ COMPUTER */
 
+.armbåndsfunktioner {
+/* Luft: øverst, i siderne og nederst */
+padding: 0 0 24px;
+}
+
+.funktion-overskrift {
+    /* stregens bredde er det somme som stregen på billedet */
+    width: 92%;
+    /* luft over, siderne og under */
+    margin: 8px auto 0;
+    /* Luft mellem teksten og stregen under den */
+    padding-bottom: 32px;
+
+    /* En lysgrå streg på 1px under overskriften */
+    border-bottom: 2px solid var(--lys-grå-farve);
+}
+
+    /* sektionerne */
     /* Samme layout for alle fire funktioner */
     .sundhed,
     .traening,
