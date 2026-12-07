@@ -458,7 +458,7 @@ main {
     font-size: var(--h2-24);
 }
 
-.omos p{
+.omos h2{
     font-family: var(--skrift-tekst);
     font-size: var(--p-16);
 }
@@ -603,7 +603,7 @@ main {
     font-weight: 300;
 }
 
-.chrome p{
+.chrome h2{
     font-family: var(--skrift-tekst);
     font-size: var(--p-16);
     font-style: italic;
