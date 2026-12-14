@@ -783,7 +783,7 @@ main {
     font-family: var(--skrift-tekst);
 
     /* Det mørke søgeikon fra din billedmappe */
-    background-image: url("../images/ikoner/search 1.svg");
+    background-image: url("../images/ikoner/search1.svg");
     background-repeat: no-repeat;
     background-position: 8px center;
     background-size: 20px;
